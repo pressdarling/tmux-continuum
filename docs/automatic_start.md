@@ -33,7 +33,7 @@ Config options:
 
 Note: The first time you reboot your machine and activate this feature you may be prompted about a script requiring
 access to a system program (i.e. - System Events). If this happens tmux will not start automatically and you will need
-to go to `System Preferences -> Security & Privacy -> Accessibility` and add the script to the list of apps that are
+to go to `System Settings -> Privacy & Security -> Accessibility` (older macOS versions use `System Preferences -> Security & Privacy -> Accessibility`) and add the script to the list of apps that are
 allowed to control your computer.
 
 ### Linux

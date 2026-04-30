@@ -15,6 +15,10 @@ start_terminal_and_run_tmux() {
 		activate
 		delay 0.5
 		tell application "System Events" to tell process "$GHOSTTY_PROCESS_NAME"
+			if (every window) is {} then
+				keystroke "n" using command down
+				delay 0.5
+			end if
 			set frontmost to true
 			keystroke "tmux"
 			key code 36
@@ -53,9 +57,7 @@ resize_to_true_full_screen() {
 			if front window exists then
 				try
 					tell front window
-						if value of attribute "AXFullScreen" then
-							set value of attribute "AXFullScreen" to false
-						else
+						if not (value of attribute "AXFullScreen") then
 							set value of attribute "AXFullScreen" to true
 						end if
 					end tell
